@@ -1,0 +1,77 @@
+.div1
+{
+    display: flex;
+    border: solid blue 5px;
+
+}
+.div2
+{
+    display: flex;
+    border: solid royalblue 5px;
+    width: 50%;
+    height: 900px;
+    flex-direction:column;
+    align-items:center;
+    background-color: lightgrey;
+}
+.div2
+{
+    display: flex;
+    border: solid royalblue 5px;
+    width: 50%;
+    height: 900px;
+    flex-direction:column;
+    align-items:center;
+    background-color: lightgrey;
+}
+.div3
+{
+    
+    border: 5px solid red;
+    border-radius:30px;
+    height:100%;
+    width:100%;
+    
+    background-color: lightyellow;
+}
+.div4
+{
+    border: 5px solid green;
+    border-radius:30px;
+    width:100%;
+    height:100%;
+    background-color: lightgreen;
+}
+.div5
+{
+    border: 5px solid orange;
+    border-radius:30px;
+    height:100%;
+    width:100%;
+    background-color: lightcoral;
+
+
+}
+.div6
+{
+    display: flex;
+    flex-direction:column;
+    border: 5px solid gray;
+    width: 50%;
+    height: 60%;
+    
+    
+    
+    
+}
+.divquesitimate
+{
+    border: 3px solid aqua;
+    border-radius:30px;
+    height:100%;
+    width:100%;
+    margin-bottom: 50px;
+    background-color:white;
+    
+
+}

@@ -1,0 +1,88 @@
+<html>
+    <head>
+
+    </head>
+    <body>
+        <link href="css/style.css" rel="stylesheet">
+        <div class="div1">
+            <div class="div2">
+                <h1 style="align-items:center">Verifica di matematica</h1>
+                <p style="align-items:center">Rispondi alle domande</p>
+                <div class="div6">
+                    <div class="divquesitimate" id="divrosso">
+                        <h1>Quanto fa 125*8?</h1>
+                        <input type="radio" id="ris1" name="quesitouno" value="800">
+                        <label for="ris1">800</label><br>
+                        <input type="radio" id="ris2" name="quesitouno" value="1000">
+                        <label for="ris2">1000</label><br>
+                        <input type="radio" id="ris3" name="quesitouno" value="1250">
+                        <label for="ris3">1250</label><br>
+                        <input type="radio" id="ris4" name="quesitouno" value="950">
+                        <label for="ris4">950</label><br><br>
+                    
+                    </div>
+                    <div class="divquesitimate">
+                        <h1>Quanto fa 144/12</h1>
+                        <input type="radio" id="risp1" name="quesitodue" value="10">
+                        <label for="risp1">10</label><br>
+                        <input type="radio" id="risp2" name="quesitodue" value="14">
+                        <label for="risp2">14</label><br>
+                        <input type="radio" id="risp3" name="quesitodue" value="12">
+                        <label for="risp3">12</label><br>
+                        <input type="radio" id="risp4" name="quesitodue" value="11">
+                        <label for="risp4">11</label><br><br>
+                        <button onclick="risposta()">Rispondi</button>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="div2">
+                <div class="div3">
+                    <p>Utente</p>
+                    <input type="text" id="nome1" placeholder="Inserisci il tuo nome">
+                    <p>Password</p>
+                    <input type="password" id="pass1" placeholder="1234"><br><br>
+                    <button onclick="accedi()" style="background-color: black; color:white;">Accedi</button>
+
+                </div>
+                <div class="div4">
+                    <h1>Calcolatrice</h1>
+                    <input type="number" id="num1" placeholder="Numero1 "><br>
+                    <label for="num">Calcolatrice</label><br>
+                    <select  id="num">
+                        <option value="+">Somma(+)</option>
+                        <option value="/">/</option>
+                        <option value="*">*</option>
+                        <option value="-">-</option>
+                    </select><br>
+                    <input type="number" id="num2" placeholder="num2"><br>
+                    <button onclick="calcola()">Calcola</button>
+                    <br>
+                    <label for="display">Risultato</label>
+                    <input type="text" id="display">
+
+
+                </div>
+                <div class="div5">
+                    <h1>Consegna</h1>
+                    <label for="noteprof">Note per il prof:</label>
+                    <input type="text" id="noteprof" placeholder="Note...">
+                    <br>
+                    <label for="checkbox1">Ho controllato tutto</label>
+                    <input type="checkbox" id="checkbox1"><br>
+                    <br>
+                    <button onclick="consegnatutto()" style="background-color:fuchsia ; color:white;">TERMINA COMPITO</button>
+
+
+                </div>
+
+            </div>
+<button onclick="caso()">cia</button>
+        </div>
+        
+        <script src="js/script.js"></script>
+    </body>
+</html>
